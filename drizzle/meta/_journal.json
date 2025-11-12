@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1761627821654,
+      "tag": "0000_icy_frog_thor",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1761629171324,
+      "tag": "0001_smiling_spiral",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1761629280438,
+      "tag": "0002_odd_blob",
+      "breakpoints": true
+    }
+  ]
+}
